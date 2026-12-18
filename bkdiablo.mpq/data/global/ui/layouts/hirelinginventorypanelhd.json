@@ -542,6 +542,14 @@
         "rect": { "x": 887, "y": 1007, "scale": 0.6 },
         "skillIconFilename": "Spells/Hireables/HrSkillIcon"
       }
+    },
+    {
+      "type": "HirelingSkillIconWidget",
+      "name": "Skill3",
+      "fields": {
+        "rect": { "x": 994, "y": 1007, "scale": 0.6 },
+        "skillIconFilename": "Spells/Hireables/HrSkillIcon"
+      }
     }
   ]
 }
