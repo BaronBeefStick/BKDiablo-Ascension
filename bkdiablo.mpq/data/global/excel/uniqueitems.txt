@@ -121,7 +121,7 @@ The Eye of Etlich	118	0		1					5	1	20	15	amu	Amulet		5	5000	dgld							ac-miss		
 The Mahim-Oak Curio	119	0		1					10	1	34	25	amu	Amulet		5	5000	lpur							all-stats		10	10	att%		10	10	res-all		10	10	ac%		10	10	res-curse		10	10	hp%		10	10	mana%		10	10																						0
 Nagelring	120	0		1					15	1	10	7	rin	Ring		5	5000	dpur							red-mag		3	3	red-dmg		3	3	att		50	75	mag%		15	30	oskill	critical strike	1	1																														0
 Manald Heal	121	0		1					15	1	20	15	rin	Ring		5	5000	oran							manasteal		4	7	regen		6	9	hp		20	20	regen-mana		20	20	oskill	warmth	1	1	aura	prayer	1	1	cast2		10	10																						0
-The Stone of Jordan	122	0		1					1	1	39	29	rin	Ring		5	5000	whit							mana		50	50	mana%		25	25	mana-kill		3	5	allskills		1	1																																	1	0
+The Stone of Jordan	122	0		1					2	1	39	29	rin	Ring		5	5000	whit							mana		50	50	mana%		25	25	mana-kill		3	5	allskills		1	1																																	1	0
 Amulet of the Viper	123	0		1					1	1	0	0	vip	Amulet		5	5000	lgry							mana		10	10	res-pois		25	25	hp		10	10			0	0			0	0			0	0			0	0																						0
 Staff of Kings	124	0		1					1	1	0	0	msf	Staff		5	5000	dgry							res-all		10	10	swing3		50	50			0	0			0	0			0	0			0	0			0	0																						0
 Horadric Staff	125	0		1					1	1	0	0	hst	Staff		5	5000	blac							mana		10	10	res-pois		25	25	hp		10	10	res-all		10	10	swing3		50	50			0	0			0	0																						0
@@ -268,7 +268,7 @@ Stormspire	264	100		1					99	1	78	70	7wc	Giant Thresher		5	5000	dblu	dblu						a
 Eaglehorn	265	100		1					1	1	77	69	6l7	Crusader Bow		5	5000	dgld	dgld						ignore-ac		1	1	lifesteal		6	8	dmg%/lvl	20			dmg%		250	250	ama		2	2	dex		25	25	skill	32	7	7	swing2		30	30	aura	Blessed Aim	6	6														0
 Windforce	266	100		1					8	1	80	73	6lw	Hydra Bow		5	5000	dyel	dyel						dex		20	20	dmg/lvl	25			manasteal		6	8	knock		1	1	dmg%		250	300	swing2		20	20	str		20	20	hit-skill	Twister	50	40																		0
 Rings																																																																										0
-Bul Katho's Wedding Band	268	100		1					1	1	66	58	rin	Ring		5	5000	dpur	dpur						hp/lvl	4			allskills		1	1	lifesteal		3	5	hp%		1	5																																		0
+Bul Katho's Wedding Band	268	100		1					2	1	66	58	rin	Ring		5	5000	dpur	dpur						hp/lvl	4			allskills		1	1	lifesteal		3	5	hp%		1	5																																		0
 The Cat's Eye	269	100		1					5	1	58	50	amu	Amulet		5	5000	oran	oran						move2		50	50	swing2		20	20	ac		100	100	ac-miss		100	100	dex		25	25	ac-hth		100	100	openwounds		40	40																						0
 The Rising Sun	270	100		1					5	1	73	65	amu	Amulet		5	5000	lgld	lgld						abs-fire/lvl	6			gethit-skill	Fire Ball	50	40	dmg-fire		100	200	fireskill		2	2	regen		11	11	extra-fire		15	20																										0
 Crescent Moon	271	100		1					5	1	58	50	amu	Amulet		5	5000	lblu	lblu						manasteal		11	15	red-mag		10	10	dmg-to-mana		10	10	mana		45	45	lifesteal		3	6	ltngskill		2	2	swing2		15	15	cast2		15	15																		0
@@ -319,7 +319,7 @@ Executioner's Justice	315	100		1					1	1	83	75	7gi	glorious axe		5	5000	blac	bla
 Stoneraven	316	100		1					1	1	72	64	amd	matriarchal spear		5	5000	dgry							dmg%		269	300	dmg-mag		101	300	res-all		40	50	ac		400	600	skilltab	2	3	6	swing3		40	40	move3		50	50	oskill	natural resistance	1	1	pierce-ltng		35	35														0
 Leviathan	317	100		1					1	1	73	65	uld	kraken shell		5	5000	cgrn	cgrn						ac%		200	220	ac		169	169	red-dmg%		20	25	str		40	50	rep-dur	5			move2		20	20	balance2		30	30	res-pois-len		100	100	hp%		5	10	deadly		20	30										0
 Larzuk's Champion	318	100			1				1	1						5	5000	lgry		flphmr	invhfh																																																					0
-Wisp	319	100		1					1	1	84	76	rin	ring		5	5000	bwht	bwht						abs-ltng%		10	20	hit-skill	Lightning	25	32	mag%		10	20	oskill	Heart of Wolverine	5	5	res-ltng		10	30	ltngskill		1	1																										0
+Wisp	319	100		1					3	1	84	76	rin	ring		5	5000	bwht	bwht						abs-ltng%		10	20	hit-skill	Lightning	25	32	mag%		10	20	oskill	Heart of Wolverine	5	5	res-ltng		10	30	ltngskill		1	1																										0
 Gargoyle's Bite	320	100		1					99	1	78	80	7ts	winged harpoon		5	5000	cgrn	cgrn						dmg%		250	350	rep-quant	30			dmg-pois	25	300	300	lifesteal		11	15	skill	Plague Javelin	3	3	skill	Poison Javelin	3	3	pierce-pois		40	50	allskills		3	3	swing2		30	30	cast2		30	30										0
 Lacerator	321	100		1					1	1	76	68	7b8	winged axe		5	5000	blac	blac						dmg%		240	280	rep-quant	25			swing2		30	30	noheal		1	1	openwounds		33	33	hit-skill	Amplify Damage	33	22																										0
 Mang Song's Lesson	322	100		1					1	1	86	82	6ws	archon staff		5	5000	dgld	dgld		inv8wsu				allskills		7	7	aura	conviction	8	12	hp%		40	50					regen-mana		30	80	cast2		115	115	mana%		40	50	res-all		40	50																		0
@@ -415,11 +415,11 @@ Measured Wrath	411	100		1					3	1	58	52	wa6	burnt text		3	5000				invbbb				war	
 Dreadfang	412	100		1					2	1	69	61	72h	legend sword		3	5000	blac	blac		inv2hsu				hit-skill	Amplify Damage	33	22	swing1		33	33	dmg%		150	280	manasteal		3	6	deadly		33	33	skill	Mirrored Blades	3	3	att%		33	33	ease		-33	-33																		0
 Wraithstep	413	100		1					2	1	73	67	utb	mirrored boots		3	5000	lgry	lgry						skilltab-war		1	1	move1		30	30	balance1		20	20	ac		50	100	dex		10	20	enr		10	20	ease		-20	-20																						0
 Bloodpact Shard	414	100		1					2	1	73	67	7di	mithril point		3	5000	dred	dred						allskills		1	2	cast1		30	30	hp%		10	15	skill	Blood Oath	2	3	skill	Blood Boil	2	3	skill	Bind Demon	1	3	mag%		20	35	slow		25	25																		0
-Sling	415	100		1					1	1	58	50	rin	Ring		3	5000			flprin					oskill	Townportal O Skill	1	1	cast1		10	10	pierce-mag		4	5	enr		10	20	slow		15	15	mag%		10	20																										0
-Opalvein	416	100		1					1	1	58	50	rin	Ring		3	5000			flprin					att-skill	Flame Wave	20	30	magdam-rand		1	1	cast1		10	10	res-all		6	11	heal-kill		1	3	mana-kill		1	3																										0
-Entropy Locket	417	100		1					1	1	60	54	amu	Amulet		3	5000								hit-skill	Miasma Chains	20	25	extra-mag		5	10	cast1		10	10	res-ltng		25	40	mana%		10	15	red-mag		8	12	magskill		1	2																						0
+Sling	415	100		1					3	1	58	50	rin	Ring		3	5000			flprin					oskill	Townportal O Skill	1	1	cast1		10	10	pierce-mag		4	5	enr		10	20	slow		15	15	mag%		10	20																										0
+Opalvein	416	100		1					3	1	58	50	rin	Ring		3	5000			flprin					att-skill	Flame Wave	20	30	magdam-rand		1	1	cast1		10	10	res-all		6	11	heal-kill		1	3	mana-kill		1	3																										0
+Entropy Locket	417	100		1					5	1	60	54	amu	Amulet		3	5000								hit-skill	Miasma Chains	20	25	extra-mag		5	10	cast1		10	10	res-ltng		25	40	mana%		10	15	red-mag		8	12	magskill		1	2																						0
 Gheed's Wager	418	100		1					1	1	79	71	utc	troll belt		3	5000	dgld	dgld						cast1		25	25	balance1		10	20	move1		10	20	ac%		90	150	pierce-mag		4	10	res-all		5	15	gold%		150	300	red-dmg%		5	10																		0
-Unique Warlock Helm	419	100		1					2	1	55	50	xsk	death mask		3	5000				invmsk				allskills		1	2	pierce-fire		5	10	pierce-mag		5	10	cast1		20	20	swing2		20	20	ac%		150	250	mana-kill		4	6																						0
+Unique Warlock Helm	419	100		1					1	1	55	50	xsk	death mask		3	5000				invmsk				allskills		1	2	pierce-fire		5	10	pierce-mag		5	10	cast1		20	20	swing2		20	20	ac%		150	250	mana-kill		4	6																						0
 Defender's Bile	420	100							1	1	110	75	cjw	jewel		3	5000				invgswe				gethit-skill	lower resist	10	35	extra-pois		5	10	dmg-pois	25	975	975	pierce-pois		5	10	addxp		3	5	mag%		15	35	gold%		25	50																						0
 Guardian's Thunder	421	100							1	1	110	75	cjw	jewel		3	5000				invgswe				gethit-skill	235	10	35	extra-ltng		5	10	dmg-ltng		500	500	pierce-ltng		5	10	addxp		3	5	mag%		15	35	gold%		25	50																						0
 Protector's Frost	422	100							1	1	110	75	cjw	jewel		3	5000				invgswe				gethit-skill	chilling armor	10	35	extra-cold		5	10	dmg-cold	125	250	500	pierce-cold		5	10	addxp		3	5	mag%		15	35	gold%		25	50																						0
@@ -438,9 +438,9 @@ Crafted Crack of the Heavens	434	100			1				1		87	75	cm3	charm		3	5000	lyel	lyel
 Crafted Rotting Fissure	435	100			1				1		87	75	cm3	charm		3	5000	lgrn	lgrn						pierce-immunity-poison		300	300	res-pois		-70	-70	Virulent-Affix1		1	1	Virulent-Affix2		1	1	Virulent-Affix3		1	1	Virulent-Affix4		1	1					Virulent-Affix6		1	1																		0
 Crafted Bone Break	436	100			1				1		87	75	cm3	charm		3	5000	whit	whit						pierce-immunity-damage		300	300	red-dmg%		-10	-10	Breaching-Affix1		1	1	Breaching-Affix2		1	1	Breaching-Affix3		1	1	Breaching-Affix4		1	1					Breaching-Affix6		1	1																		0
 Crafted Black Cleft	437	100			1				1		87	75	cm3	charm		3	5000	lgry	lgry						pierce-immunity-magic		300	300	res-mag		-45	-45	Mystical-Affix1		1	1	Mystical-Affix2		1	1	Mystical-Affix3		1	1	Mystical-Affix4		1	1					Mystical-Affix6		1	1																		0
-Charm Modifiers	438	100		1					1	1	1	1	mfc	charm		1	1			flptrch	invchm	item_gem	12	item_gem	res-all		-30	-30	mag%		-199	-199	mag%/lvl	4																																								0
-Charm Level Reward	439	100		1					1	1	1	90	mff	charm		1	1			flptrch	invchm	item_gem	12	item_gem	mag%		35	35																																														0
-Charm Blank	440	100		1					1	1	1	1	mfd	charm		1	1			flptrch	invchm	item_gem	12	item_gem																																																		0
+Charm Modifiers	438	100		1	1				1	1	1	1	mfc	charm		1	1			flptrch	invchm	item_gem	12	item_gem	res-all		-30	-30	mag%		-199	-199	mag%/lvl	4																																								0
+Charm Level Reward	439	100		1	1				1	1	1	90	mff	charm		1	1			flptrch	invchm	item_gem	12	item_gem	mag%		35	35																																														0
+Charm Blank	440	100		1	1				1	1	1	1	mfd	charm		1	1			flptrch	invchm	item_gem	12	item_gem																																																		0
 Neverfrost	441	100		1					1	1	78	29	jew	jewel		3	5000								cast2		2	5	swing2		5	10	nofreeze		1	1	addxp		2	2																																		0
 Rainbow Facet	442	100		1					1	1	85	49	jew	jewel		3	5000								dmg-mag		30	43	pierce-mag		4	5	extra-mag		4	5	levelup-skill	Bone Armor	100	51	addxp		2	2																														0
 Rainbow Facet	443	100		1					1	1	85	49	jew	jewel		3	5000								dmg-mag		30	43	pierce-mag		4	5	extra-mag		4	5	death-skill	Blessed Hammer	100	60	addxp		2	2																														0
@@ -504,10 +504,10 @@ Diamond Dust	500	100		1					99	1	85	88	ung	Diamond Mail		5	5000	whit	cblu						a
 Electrified	501	100		1					1	1	46	38	xhn	Mesh Armor		3	5000	dgld	dgld						abs-ltng%		10	15	enr		10	20	ac%		100	200	mana%		5	5	move2		50	50	swing2		25	25	cast2		25	25	allskills		1	1	mana-kill		3	3	dmg-ltng		1	501	extra-ltng		10	25						0
 Flamestrikes	502	100		1					99	1	87	88	6cb	Great Bow		5	5000	dred	dred						hit-skill	Fire Ball	50	30	oskill	Multiple Shot	10	10	all-stats		10	20	swing2		40	40	move2		40	40	dmg-fire		250	500	dmg-mag		250	500	dmg-norm		50	100																		0
 Primal Gae Bolg	503	100		1					1	1	90	88	7ts	Winged Harpoon		5	5000	blac	blac						pierce-immunity-damage		300	300	hit-skill	Amplify Damage	20	20	dmg%		300	300	pierce-dmg		25	25	dmg-norm		100	150	dex		30	30	str		30	30	swing2		40	40	att%		200	200														0
-Primal Sickle of Perseus	504	100		1					1	1	90	88	7wc	Giant Thresher		5	5000	whit	whit						dmg%		450	450	pierce-dmg		20	20	swing2		80	80	pierce-immunity-damage		300	300	ar%		200	200	gold%		300	300	cheap		15	15	res-curse		100	100	randclassskill1		0	7	ethereal		1	1	skill	Psychic Ward	7	7						0
+Primal Sickle of Perseus	504	100		1					1	1	90	88	7wc	Giant Thresher		5	5000	whit	whit						dmg%		450	450	pierce-dmg		20	20	swing2		80	80	pierce-immunity-damage		300	300	att%		200	200	gold%		300	300	cheap		15	15	res-curse		100	100	randclassskill1		0	7	ethereal		1	1	skill	Psychic Ward	7	7						0
 Primal Warlords Thirst	505	100		1					1	1	90	88	7lw	feral claws		5	5000	dred	dred						ass		3	3	oskill	Fire Mastery	2	2	oskill	Corpse Explosion	10	10	cast2		30	30	swing2		30	30	red-dmg%		15	15	skill	Death Sentry	2	2	skill	Wake of Fire Sentry	2	2	pierce-fire		10	10														0
-Spectral Claws	506	100		1					48	1	87	88	7lw	feral claws		5	5000	blac	blac						gethit-skill	Amplify Damage	55	10	dmg%		290	400	oskill	Echoing Strike	50	50	skill	weapon block	2	2	dex		50	100	dex%		5	10	cast2		40	40	dmg-norm		100	150	lifesteal		6	7	manasteal		6	7										0
+Spectral Claws	506	100		1					48	1	87	88	7lw	feral claws		5	5000	blac	blac						gethit-skill	Amplify Damage	55	10	dmg%		290	400	skill	Blade Fury	3	3	skill	weapon block	2	2	dex		50	100	dex%		5	10	swing2		40	40	dmg-norm		100	150	lifesteal		6	7	manasteal		6	7										0
 Titan's Force	507	100		1					1	1	85	49	jew	jewel		5	5000								pierce-dmg		4	5	dmg%		30	30	addxp		2	2	levelup-skill	frozen armor	100	60																																		0
 Titan's Resolve	508	100		1					1	1	85	49	jew	jewel		5	5000								pierce-dmg		4	5	dmg%		30	30	addxp		2	2	death-skill	static field	100	60																																		0
 Gheed's Lucky Charm	509	100		1					1	1	96	50	cm3	charm		5	5000	whit	whit						mag%		40	100	gold%		150	300																																										0
-test	510	100		0	1				1	1	1	1	cm1	charm		5	5000								cheap		100	100	move2		100	100																																										0
+An Evil Force	510	100		1	1				1	1	60	1	cm1	charm		5	5000								mag%		-199	-199																																														0

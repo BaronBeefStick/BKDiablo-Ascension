@@ -2,7 +2,7 @@ Treasure Class	group	level	Picks	Unique	Set	Rare	Magic	NoDrop	Item1	Prob1	Item2	
 AND			1																																			0
 Craft		1	1					0	pct	1	bct	1	cct	1	sct	1																						0
 Ultrarare consumable			1					4700	rrr	1	AND	1375	rtr	1	fel	1																						0
-Event			1						mfp	5	gft	1	AND	850																								0
+Event			1						mfp	5	GFT Gifts	1	AND	850																								0
 Gold			1						gld, mul=1280	1	AND	4																										0
 Jewelry A			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2																		0
 Jewelry B			1						rin	8	amu	4	jew	2	cm3	2	cm2	2	cm1	2																		0
@@ -796,14 +796,45 @@ Andarielq Item (H) Desecrated E			7	995	995	1024	1024	19	Act 4 (H) Equip C	19	Ac
 Andarielq Item (H) Desecrated F			7	995	995	1024	1024	19	Act 5 (H) Equip C	19	Act 5 (H) Good	3	Ancient Statue 1	2		0																						0
 Andarielq Item (H) Desecrated G			7	995	995	1024	1024	19	Act 5 (H) Equip B	19	Act 5 (H) Good	3	Ancient Statue 1	2		0																						0
 Andarielq Item (H) Desecrated H			7	995	995	1024	1024	19	Act 5 (H) Equip C	19	Act 5 (H) Good	3	Ancient Statue 1	2		0																						0
-Andarielq (H) Desecrated A	20	74	-2					0	Andarielq Item (H) Desecrated A	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated B	20	78	-2					0	Andarielq Item (H) Desecrated B	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated C	20	81	-2					0	Andarielq Item (H) Desecrated C	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated D	20	84	-2					0	Andarielq Item (H) Desecrated D	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated E	20	87	-2					0	Andarielq Item (H) Desecrated E	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated F	20	90	-2					0	Andarielq Item (H) Desecrated F	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated G	20	93	-2					0	Andarielq Item (H) Desecrated G	1	Andarielq Essence (H)	1																										0
-Andarielq (H) Desecrated H	20	96	-2					0	Andarielq Item (H) Desecrated H	1	Andarielq Essence (H)	1																										0
+GFT G1			1						y01	154	y02	154	y03	154	y04	154	y05	154	y06	154	y07	154	y08	154	y09	154	y10	154										0
+GFT G2			1						y11	154	y12	154	y13	154	y14	154	y15	154	y16	154	y17	154	y18	154	y19	154	y20	154										0
+GFT G3			1						y21	21	y22	21	y23	21	y24	21	y25	21	y26	21	y27	21	y28	21	y29	21	y30	21										0
+GFT G4			1						y31	21	y32	21	y33	21	y34	21	y35	21	y36	21	y37	21	y38	21	y39	21	y40	21										0
+GFT G5			1						y41	10	y42	10	y43	10	y44	10	y45	10	y46	10	y47	10	y48	10	y49	10	y50	10										0
+GFT G6			1						y51	10	y52	10	y53	10	y54	10	y55	10	y56	10	y57	10	y58	10	y59	10	y60	10										0
+GFT G7			1						y61	10	y62	10	y63	10	y64	10	y65	10	y66	7	y67	7	y68	7	y69	7	y70	7										0
+GFT G8			1						y71	7	y72	7	y73	7	y74	7	y75	7	y76	7	y77	7	y78	7	y79	7	y80	7										0
+GFT G9			1						y81	7	y82	7	y83	7	y84	7	y85	7	y86	7	y87	7	y88	7	y89	7	y90	7										0
+GFT G10			1						y91	7	y92	7	y93	7	y94	7	y95	7	y96	7	y97	7	y98	7	y99	7	y00	7										0
+GFT Gifts			1						GFT G1	1540	GFT G2	1540	GFT G3	210	GFT G4	210	GFT G5	100	GFT G6	100	GFT G7	85	GFT G8	70	GFT G9	70	GFT G10	70										0
+GFT Boss Gifts			1						GFT G3	210	GFT G4	210	GFT G5	100	GFT G6	100	GFT G7	85	GFT G8	70	GFT G9	70	GFT G10	70														0
+GFT Boss Roll 20			1					24	GFT Boss Gifts	1																												0
+GFT U1			1						y21	21	y22	21	y23	21	y24	21	y25	21	y26	21	y27	21	y28	21	y29	21	y30	21										0
+GFT U2			1						y31	21	y32	21	y33	21	y34	21	y35	21	y36	21	y37	21	y38	21	y39	21	y40	21										0
+GFT U3			1						y41	10	y42	10	y43	10	y44	10	y45	10	y46	10	y47	10	y48	10	y49	10	y50	10										0
+GFT U4			1						y51	10	y52	10	y53	10	y54	10	y55	10	y56	10	y57	10	y58	10	y59	10	y60	10										0
+GFT U5			1						y61	10	y62	10	y63	10	y64	10	y65	10																				0
+GFT Uber Gifts			1						GFT U1	210	GFT U2	210	GFT U3	100	GFT U4	100	GFT U5	50																				0
+GFT Z1			1						z01	10	z02	10	z03	10	z04	10	z05	10	z06	10	z07	10	z08	10	z09	10	z10	10										0
+GFT Z2			1						z11	10	z12	10	z13	10	z14	10	z15	10	z16	10	z17	10	z18	10	z19	10	z20	10										0
+GFT Z3			1						z21	10	z22	10	z23	10	z24	10	z25	10	z26	10	z27	10	z28	10	z29	10	z30	10										0
+GFT Z4			1						z31	10	z32	10	z33	10	z34	10	z35	10	z36	10	z37	10	z38	10	z39	10	z40	10										0
+GFT Z5			1						z41	10	z42	10	z43	10	z44	10	z45	10	z46	10	z47	10	z48	10	z49	10	z50	10										0
+GFT Z6			1						z51	10	z52	10	z53	10	z54	10	z55	10	z56	10	z57	10	z58	10	z59	10	z60	10										0
+GFT Z7			1						z61	10	z62	10	z63	10	z64	10																						0
+GFT Z Gifts			1						GFT Z1	100	GFT Z2	100	GFT Z3	100	GFT Z4	100	GFT Z5	100	GFT Z6	100	GFT Z7	40																0
+GFT Z Roll			1					99	GFT Z Gifts	1																												0
+GFT Roll 5			1					199	GFT Gifts	1																												0
+GFT Roll 10			1					49	GFT Gifts	1																												0
+GFT Roll 20			1					24	GFT Gifts	1																												0
+Andarielq (H) Desecrated A	20	74	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated A	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated B	20	78	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated B	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated C	20	81	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated C	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated D	20	84	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated D	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated E	20	87	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated E	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated F	20	90	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated F	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated G	20	93	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated G	1	GFT Boss Roll 20	1																								0
+Andarielq (H) Desecrated H	20	96	-3					0	Andarielq Essence (H)	1	Andarielq Item (H) Desecrated H	1	GFT Boss Roll 20	1																								0
 Duriel Essence (H)			1					0	tes	1																												0
 Duriel Items (H)			7	983	983	983	1024	19	gld,mul=2048	11	Act 3 (H) Equip A	19	Act 3 (H) Junk	15	Act 3 (H) Good	3																						0
 Duriel - Base			7	983	983	983	1024	19	gld,mul=1280	11	Act 3 Equip A	19	Act 3 Junk	15	Act 3 Good	3																						0
@@ -920,10 +951,10 @@ Mephisto Item (H) Desecrated A			7	983	983	983	1024	15	gld,mul=2048	5	Act 4 (H) 
 Mephisto Item (H) Desecrated B			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip A	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 3	2		0																		0
 Mephisto Item (H) Desecrated C			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip B	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 3	2		0																		0
 Mephisto Item (H) Desecrated D			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip C	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 3	2		0																		0
-Mephisto (H) Desecrated A	22	87	-2					0	Mephisto Item (H) Desecrated A	1	Mephisto Essence (H)	1																										0
-Mephisto (H) Desecrated B	22	90	-2					0	Mephisto Item (H) Desecrated B	1	Mephisto Essence (H)	1																										0
-Mephisto (H) Desecrated C	22	93	-2					0	Mephisto Item (H) Desecrated C	1	Mephisto Essence (H)	1																										0
-Mephisto (H) Desecrated D	22	96	-2					0	Mephisto Item (H) Desecrated D	1	Mephisto Essence (H)	1																										0
+Mephisto (H) Desecrated A	22	87	-3					0	Mephisto Essence (H)	1	Mephisto Item (H) Desecrated A	1	GFT Boss Roll 20	1																								0
+Mephisto (H) Desecrated B	22	90	-3					0	Mephisto Essence (H)	1	Mephisto Item (H) Desecrated B	1	GFT Boss Roll 20	1																								0
+Mephisto (H) Desecrated C	22	93	-3					0	Mephisto Essence (H)	1	Mephisto Item (H) Desecrated C	1	GFT Boss Roll 20	1																								0
+Mephisto (H) Desecrated D	22	96	-3					0	Mephisto Essence (H)	1	Mephisto Item (H) Desecrated D	1	GFT Boss Roll 20	1																								0
 Mephistoq			7	993	993	1024	1024	15	Act 4 Equip A	52	Act 4 Good	3																										0
 Mephistoq (N)			7	993	993	1024	1024	15	Act 4 (N) Equip A	52	Act 4 (N) Good	3																										0
 Mephistoq (H)			7	993	993	1024	1024	15	Act 4 (H) Equip A	52	Act 4 (H) Good	3	ceh	1																								0
@@ -939,8 +970,8 @@ Diablo (N) Desecrated C	23	73	7	983	983	983	1024	15	gld,mul=1536	5	Act 3 (H) Equ
 Diablo (H)			-2	983	983	983	1024	0	Diablo Essence (H)	1	Diablo Items (H)	1																										0
 Diablo Item (H) Desecrated A			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip B	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 4	2		0																		0
 Diablo Item (H) Desecrated B			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip C	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 4	2		0																		0
-Diablo (H) Desecrated A	23	94	-2					0	Diablo Item (H) Desecrated A	1	Diablo Essence (H)	1																										0
-Diablo (H) Desecrated B	23	96	-2					0	Diablo Item (H) Desecrated B	1	Diablo Essence (H)	1																										0
+Diablo (H) Desecrated A	23	94	-3					0	Diablo Essence (H)	1	Diablo Item (H) Desecrated A	1	GFT Boss Roll 20	1																								0
+Diablo (H) Desecrated B	23	96	-3					0	Diablo Essence (H)	1	Diablo Item (H) Desecrated B	1	GFT Boss Roll 20	1																								0
 Diabloq			7	993	993	1024	1024	15	Act 5 Equip A	52	Act 5 Good	3																										0
 Diabloq (N)			7	993	993	1024	1024	15	Act 5 (N) Equip A	52	Act 5 (N) Good	3																										0
 Diabloq (H)			7	993	993	1024	1024	15	Act 5 (H) Equip A	52	Act 5 (H) Good	3	bet	1																								0
@@ -974,7 +1005,7 @@ Baal (N)			7	983	983	983	1024	15	gld,mul=1536	5	Act 1 (H) Equip A	52	Act 1 (H) J
 Baal (N) Desecrated	29	75	7	983	983	983	1024	15	gld,mul=1536	5	Act 3 (H) Equip A	52	Act 3 (H) Junk	5	Act 3 (H) Good	3																						0
 Baal (H)			-2	983	983	983	1024	0	Baal Essence (H)	1	Baal Items (H)	1																										0
 Baal Item (H) Desecrated			7	983	983	983	1024	15	gld,mul=2048	5	Act 5 (H) Equip C	52	Act 5 (H) Junk	5	Act 5 (H) Good	3	Ancient Statue 5	2		0																		0
-Baal (H) Desecrated	29	99	-2					0	Baal Item (H) Desecrated	1	Baal Essence (H)	1																										0
+Baal (H) Desecrated	29	99	-3					0	Baal Essence (H)	1	Baal Item (H) Desecrated	1	GFT Boss Roll 20	1																								0
 Baalq			7	993	993	1024	1024	15	Act 1 (N) Equip A	52	Act 1 (N) Good	3																										0
 Baalq (N)			7	993	993	1024	1024	15	Act 1 (H) Equip A	52	Act 1 (H) Good	3																										0
 Baalq (H)			7	993	993	1024	1024	15	Act 5 (H) Equip B	52	Act 5 (H) Good	3	fed	1																								0
@@ -1149,10 +1180,10 @@ Duriel (H) Desecrated Five			5					0	tsc	1	Duriel (H) - Base Desecrated A	2					
 Duriel (H) Desecrated Town Portal			5					0	tsc	1	Duriel (H) - Base Desecrated B	2																										0
 Duriel (H) Desecrated Scrolls			5					0	tsc	1	Duriel (H) - Base Desecrated C	2																										0
 Duriel (H) Desecrated Incoming			5					0	tsc	1	Duriel (H) - Base Desecrated D	2																										0
-Duriel (H) Desecrated A	34	88	1					0	Duriel (H) Desecrated Five	1																												0
-Duriel (H) Desecrated B	34	90	1					0	Duriel (H) Desecrated Town Portal	1																												0
-Duriel (H) Desecrated C	34	93	1					0	Duriel (H) Desecrated Scrolls	1																												0
-Duriel (H) Desecrated D	34	96	1					0	Duriel (H) Desecrated Incoming	1																												0
+Duriel (H) Desecrated A	34	88	-3					0	Duriel Essence (H)	1	Duriel (H) Desecrated Five	1	GFT Boss Roll 20	1																								0
+Duriel (H) Desecrated B	34	90	-3					0	Duriel Essence (H)	1	Duriel (H) Desecrated Town Portal	1	GFT Boss Roll 20	1																								0
+Duriel (H) Desecrated C	34	93	-3					0	Duriel Essence (H)	1	Duriel (H) Desecrated Scrolls	1	GFT Boss Roll 20	1																								0
+Duriel (H) Desecrated D	34	96	-3					0	Duriel Essence (H)	1	Duriel (H) Desecrated Incoming	1	GFT Boss Roll 20	1																								0
 Durielq			5					0	Durielq - Base	1																												0
 Durielq (N)			5					0	Durielq (N) - Base	1																												0
 Durielq (H)			5					0	Durielq (H) - Base	1																												0
@@ -1414,3 +1445,174 @@ Rift (H) Herald A	42	95	-6					0	Rift (H) Monster Misc	1	Rift (H) Good High	1	Ri
 Rift (H) Herald B	42	96	-6					0	Rift (H) Monster Misc	1	Rift (H) Good High	1	Rift Crafts (H) Premium	1	Rift Gold	2	Rift (H) Herald Item 1 Extra	1																				0
 Rift (H) Herald C	42	97	-6					0	Rift (H) Monster Misc	1	Rift (H) Good High	1	Rift Crafts (H) Premium	1	Rift Gold	2	Rift (H) Herald Item 2 Extra	1																				0
 Rift (H) Herald D	42	98	-6					0	Rift (H) Monster Misc	1	Rift (H) Good High	1	Rift Crafts (H) Premium	1	Rift Gold	2	Rift (H) Herald Item 2 Extra	1																				0
+Act 1 (H) H2H A G5	7	63	-2					0	Act 1 (H) H2H A	1	GFT Roll 5	1																										0
+Act 1 (H) Champ A G10	13	63	-2					0	Act 1 (H) Champ A	1	GFT Roll 10	1																										0
+Act 1 (H) Unique A G10	15	63	-2					0	Act 1 (H) Unique A	1	GFT Roll 10	1																										0
+Act 1 (H) Champ A Desecrated G10	36	63	-2					0	Act 1 (H) Champ A Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Unique A Desecrated G10	37	63	-2					0	Act 1 (H) Unique A Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) H2H B G5	7	66	-2					0	Act 1 (H) H2H B	1	GFT Roll 5	1																										0
+Act 1 (H) Champ B G10	13	66	-2					0	Act 1 (H) Champ B	1	GFT Roll 10	1																										0
+Act 1 (H) Unique B G10	15	66	-2					0	Act 1 (H) Unique B	1	GFT Roll 10	1																										0
+Act 1 (H) Champ B Desecrated G10	36	66	-2					0	Act 1 (H) Champ B Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Unique B Desecrated G10	37	66	-2					0	Act 1 (H) Unique B Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) H2H A G5	7	69	-2					0	Act 2 (H) H2H A	1	GFT Roll 5	1																										0
+Act 2 (H) Champ A G10	13	69	-2					0	Act 2 (H) Champ A	1	GFT Roll 10	1																										0
+Act 2 (H) Unique A G10	15	69	-2					0	Act 2 (H) Unique A	1	GFT Roll 10	1																										0
+Act 2 (H) Champ A Desecrated G10	36	69	-2					0	Act 2 (H) Champ A Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) Unique A Desecrated G10	37	69	-2					0	Act 2 (H) Unique A Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) H2H C G5	7	73	-2					0	Act 2 (H) H2H C	1	GFT Roll 5	1																										0
+Act 2 (H) Champ C G10	13	72	-2					0	Act 2 (H) Champ C	1	GFT Roll 10	1																										0
+Act 2 (H) Unique C G10	15	72	-2					0	Act 2 (H) Unique C	1	GFT Roll 10	1																										0
+Act 2 (H) Champ C Desecrated G10	36	72	-2					0	Act 2 (H) Champ C Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) Unique C Desecrated G10	37	72	-2					0	Act 2 (H) Unique C Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) H2H A G5	7	74	-2					0	Act 3 (H) H2H A	1	GFT Roll 5	1																										0
+Act 3 (H) Champ A G10	13	74	-2					0	Act 3 (H) Champ A	1	GFT Roll 10	1																										0
+Act 3 (H) Unique A G10	15	74	-2					0	Act 3 (H) Unique A	1	GFT Roll 10	1																										0
+Act 3 (H) Champ A Desecrated G10	36	74	-2					0	Act 3 (H) Champ A Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) Unique A Desecrated G10	37	74	-2					0	Act 3 (H) Unique A Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) H2H B G5	7	71	-2					0	Act 2 (H) H2H B	1	GFT Roll 5	1																										0
+Act 2 (H) Champ B G10	13	71	-2					0	Act 2 (H) Champ B	1	GFT Roll 10	1																										0
+Act 2 (H) Unique B G10	15	71	-2					0	Act 2 (H) Unique B	1	GFT Roll 10	1																										0
+Act 2 (H) Champ B Desecrated G10	36	71	-2					0	Act 2 (H) Champ B Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) Unique B Desecrated G10	37	71	-2					0	Act 2 (H) Unique B Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Cast C G5	8	68	-2					0	Act 1 (H) Cast C	1	GFT Roll 5	1																										0
+Act 1 (H) Champ C G10	13	68	-2					0	Act 1 (H) Champ C	1	GFT Roll 10	1																										0
+Act 1 (H) Unique C G10	15	68	-2					0	Act 1 (H) Unique C	1	GFT Roll 10	1																										0
+Act 1 (H) Champ C Desecrated G10	36	68	-2					0	Act 1 (H) Champ C Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Unique C Desecrated G10	37	68	-2					0	Act 1 (H) Unique C Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Cast B G5	8	66	-2					0	Act 1 (H) Cast B	1	GFT Roll 5	1																										0
+Act 4 (H) Cast A G5	8	78	-2					0	Act 4 (H) Cast A	1	GFT Roll 5	1																										0
+Act 4 (H) Champ A G10	13	78	-2					0	Act 4 (H) Champ A	1	GFT Roll 10	1																										0
+Act 4 (H) Unique A G10	15	78	-2					0	Act 4 (H) Unique A	1	GFT Roll 10	1																										0
+Act 4 (H) Champ A Desecrated G10	36	78	-2					0	Act 4 (H) Champ A Desecrated	1	GFT Roll 10	1																										0
+Act 4 (H) Unique A Desecrated G10	37	78	-2					0	Act 4 (H) Unique A Desecrated	1	GFT Roll 10	1																										0
+Act 1 (H) Cast A G5	8	63	-2					0	Act 1 (H) Cast A	1	GFT Roll 5	1																										0
+Act 2 (H) Cast B G5	8	71	-2					0	Act 2 (H) Cast B	1	GFT Roll 5	1																										0
+Act 3 (H) Cast A G5	8	74	-2					0	Act 3 (H) Cast A	1	GFT Roll 5	1																										0
+Act 1 (H) H2H C G5	7	68	-2					0	Act 1 (H) H2H C	1	GFT Roll 5	1																										0
+Act 5 (H) H2H C G5	7	85	-2					0	Act 5 (H) H2H C	1	GFT Roll 5	1																										0
+Act 5 (H) Champ C G10	13	85	-2					0	Act 5 (H) Champ C	1	GFT Roll 10	1																										0
+Act 5 (H) Unique C G10	15	85	-2					0	Act 5 (H) Unique C	1	GFT Roll 10	1																										0
+Act 5 (H) Champ C Desecrated G10	36	85	-2					0	Act 5 (H) Champ C Desecrated	1	GFT Roll 10	1																										0
+Act 5 (H) Unique C Desecrated G10	37	85	-2					0	Act 5 (H) Unique C Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) H2H B G5	7	76	-2					0	Act 3 (H) H2H B	1	GFT Roll 5	1																										0
+Act 3 (H) Champ B G10	13	75	-2					0	Act 3 (H) Champ B	1	GFT Roll 10	1																										0
+Act 3 (H) Unique B G10	15	75	-2					0	Act 3 (H) Unique B	1	GFT Roll 10	1																										0
+Act 3 (H) Champ B Desecrated G10	36	75	-2					0	Act 3 (H) Champ B Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) Unique B Desecrated G10	37	75	-2					0	Act 3 (H) Unique B Desecrated	1	GFT Roll 10	1																										0
+Act 4 (H) H2H A G5	7	79	-2					0	Act 4 (H) H2H A	1	GFT Roll 5	1																										0
+Act 1 (H) Wraith B G5	10	66	-2					0	Act 1 (H) Wraith B	1	GFT Roll 5	1																										0
+Act 1 (H) Wraith C G5	10	68	-2					0	Act 1 (H) Wraith C	1	GFT Roll 5	1																										0
+Act 2 (H) Wraith C G5	10	72	-2					0	Act 2 (H) Wraith C	1	GFT Roll 5	1																										0
+Act 3 (H) Wraith A G5	10	74	-2					0	Act 3 (H) Wraith A	1	GFT Roll 5	1																										0
+Act 5 (H) Cast C G5	8	85	-2					0	Act 5 (H) Cast C	1	GFT Roll 5	1																										0
+Quill 1 (H) G5	16	60	-2					0	Quill 1 (H)	1	GFT Roll 5	1																										0
+Quill 2 (H) G5	16	62	-2					0	Quill 2 (H)	1	GFT Roll 5	1																										0
+Quill 3 (H) G5	16	65	-2					0	Quill 3 (H)	1	GFT Roll 5	1																										0
+Quill 4 (H) G5	16	68	-2					0	Quill 4 (H)	1	GFT Roll 5	1																										0
+Quill 5 (H) G5	16	85	-2					0	Quill 5 (H)	1	GFT Roll 5	1																										0
+Swarm 1 (H) G5	17	68	-2					0	Swarm 1 (H)	1	GFT Roll 5	1																										0
+Swarm 2 (H) G5	17	74	-2					0	Swarm 2 (H)	1	GFT Roll 5	1																										0
+Act 3 (H) H2H C G5	7	77	-2					0	Act 3 (H) H2H C	1	GFT Roll 5	1																										0
+Act 3 (H) Champ C G10	13	77	-2					0	Act 3 (H) Champ C	1	GFT Roll 10	1																										0
+Act 3 (H) Unique C G10	15	77	-2					0	Act 3 (H) Unique C	1	GFT Roll 10	1																										0
+Act 3 (H) Champ C Desecrated G10	36	77	-2					0	Act 3 (H) Champ C Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) Unique C Desecrated G10	37	77	-2					0	Act 3 (H) Unique C Desecrated	1	GFT Roll 10	1																										0
+Act 2 (H) Cast A G5	8	69	-2					0	Act 2 (H) Cast A	1	GFT Roll 5	1																										0
+Act 2 (H) Cast C G5	8	72	-2					0	Act 2 (H) Cast C	1	GFT Roll 5	1																										0
+Act 3 (H) Cast B G5	8	75	-2					0	Act 3 (H) Cast B	1	GFT Roll 5	1																										0
+Act 5 (H) Cast B G5	8	83	-2					0	Act 5 (H) Cast B	1	GFT Roll 5	1																										0
+Act 5 (H) Champ B G10	13	83	-2					0	Act 5 (H) Champ B	1	GFT Roll 10	1																										0
+Act 5 (H) Unique B G10	15	83	-2					0	Act 5 (H) Unique B	1	GFT Roll 10	1																										0
+Act 5 (H) Champ B Desecrated G10	36	83	-2					0	Act 5 (H) Champ B Desecrated	1	GFT Roll 10	1																										0
+Act 5 (H) Unique B Desecrated G10	37	83	-2					0	Act 5 (H) Unique B Desecrated	1	GFT Roll 10	1																										0
+Act 3 (H) Wraith B G5	10	75	-2					0	Act 3 (H) Wraith B	1	GFT Roll 5	1																										0
+Act 4 (H) Wraith A G5	10	78	-2					0	Act 4 (H) Wraith A	1	GFT Roll 5	1																										0
+Act 4 (H) Wraith B G5	10	80	-2					0	Act 4 (H) Wraith B	1	GFT Roll 5	1																										0
+Act 3 (H) Cast C G5	8	77	-2					0	Act 3 (H) Cast C	1	GFT Roll 5	1																										0
+Andarielq (H) G20			-2					0	Andarielq (H)	1	GFT Boss Roll 20	1																										0
+Act 1 (H) Miss A G5	9	63	-2					0	Act 1 (H) Miss A	1	GFT Roll 5	1																										0
+Act 1 (H) Miss B G5	9	66	-2					0	Act 1 (H) Miss B	1	GFT Roll 5	1																										0
+Act 1 (H) Miss C G5	9	68	-2					0	Act 1 (H) Miss C	1	GFT Roll 5	1																										0
+Act 3 (H) Miss B G5	9	75	-2					0	Act 3 (H) Miss B	1	GFT Roll 5	1																										0
+Act 2 (H) Miss A G5	9	69	-2					0	Act 2 (H) Miss A	1	GFT Roll 5	1																										0
+Act 2 (H) Miss B G5	9	71	-2					0	Act 2 (H) Miss B	1	GFT Roll 5	1																										0
+Duriel (H) G20			-2					0	Duriel (H)	1	GFT Boss Roll 20	1																										0
+Radament (H) G20			-2					0	Radament (H)	1	GFT Roll 20	1																										0
+Radament (H) Desecrated A G20	21	86	-2					0	Radament (H) Desecrated A	1	GFT Roll 20	1																										0
+Flying Scimitar (H) G5			-2					0	Flying Scimitar (H)	1	GFT Roll 5	1																										0
+Flying Scimitar (H) G10			-2					0	Flying Scimitar (H)	1	GFT Roll 10	1																										0
+Mephisto (H) G20			-2					0	Mephisto (H)	1	GFT Boss Roll 20	1																										0
+Diablo (H) G20			-2					0	Diablo (H)	1	GFT Boss Roll 20	1																										0
+Summoner (H) G20			-2					0	Summoner (H)	1	GFT Roll 20	1																										0
+Summoner (H) Desecrated A G20	24	80	-2					0	Summoner (H) Desecrated A	1	GFT Roll 20	1																										0
+Izual (H) G20			-2					0	Izual (H)	1	GFT Roll 20	1																										0
+Izual (H) Desecrated A G20	32	86	-2					0	Izual (H) Desecrated A	1	GFT Roll 20	1																										0
+Blood Raven (H) G20			-2					0	Blood Raven (H)	1	GFT Roll 20	1																										0
+Blood Raven (H) Desecrated A G20	30	88	-2					0	Blood Raven (H) Desecrated A	1	GFT Roll 20	1																										0
+Act 4 (H) Cast B G5	8	80	-2					0	Act 4 (H) Cast B	1	GFT Roll 5	1																										0
+Act 4 (H) Champ B G10	13	80	-2					0	Act 4 (H) Champ B	1	GFT Roll 10	1																										0
+Act 4 (H) Unique B G10	15	80	-2					0	Act 4 (H) Unique B	1	GFT Roll 10	1																										0
+Act 4 (H) Champ B Desecrated G10	36	80	-2					0	Act 4 (H) Champ B Desecrated	1	GFT Roll 10	1																										0
+Act 4 (H) Unique B Desecrated G10	37	80	-2					0	Act 4 (H) Unique B Desecrated	1	GFT Roll 10	1																										0
+Act 4 (H) H2H B G5	7	80	-2					0	Act 4 (H) H2H B	1	GFT Roll 5	1																										0
+ROP (H) G20			-2					0	ROP (H)	1	GFT Roll 20	1																										0
+Council (H) G20	98		-2					0	Council (H)	1	GFT Roll 20	1																										0
+Council (H) Desecrated A G20	25	85	-2					0	Council (H) Desecrated A	1	GFT Roll 20	1																										0
+Griswold (H) G20			-2					0	Griswold (H)	1	GFT Roll 20	1																										0
+Griswold (H) Desecrated A G20	26	87	-2					0	Griswold (H) Desecrated A	1	GFT Roll 20	1																										0
+Act 2 (H) Miss C G5	9	72	-2					0	Act 2 (H) Miss C	1	GFT Roll 5	1																										0
+Act 5 (H) Cast A G5	8	81	-2					0	Act 5 (H) Cast A	1	GFT Roll 5	1																										0
+Act 5 (H) Champ A G10	13	81	-2					0	Act 5 (H) Champ A	1	GFT Roll 10	1																										0
+Act 5 (H) Unique A G10	15	81	-2					0	Act 5 (H) Unique A	1	GFT Roll 10	1																										0
+Act 5 (H) Champ A Desecrated G10	36	81	-2					0	Act 5 (H) Champ A Desecrated	1	GFT Roll 10	1																										0
+Act 5 (H) Unique A Desecrated G10	37	81	-2					0	Act 5 (H) Unique A Desecrated	1	GFT Roll 10	1																										0
+Cow (H) G5	99	0	-2					0	Cow (H)	1	GFT Roll 5	1																										0
+Trapped Soul (H) G5			-2					0	Trapped Soul (H)	1	GFT Roll 5	1																										0
+Trapped Soul (H) G10			-2					0	Trapped Soul (H)	1	GFT Roll 10	1																										0
+Smith (H) G20			-2					0	Smith (H)	1	GFT Roll 20	1																										0
+Smith (H) Desecrated A G20	31	73	-2					0	Smith (H) Desecrated A	1	GFT Roll 20	1																										0
+Haphesto (H) G20			-2					0	Haphesto (H)	1	GFT Roll 20	1																										0
+Haphesto (H) Desecrated A G20	27	88	-2					0	Haphesto (H) Desecrated A	1	GFT Roll 20	1																										0
+Act 5 (H) H2H A G5	7	82	-2					0	Act 5 (H) H2H A	1	GFT Roll 5	1																										0
+Act 5 (H) H2H B G5	7	83	-2					0	Act 5 (H) H2H B	1	GFT Roll 5	1																										0
+Nihlathak (H) G20			-2					0	Nihlathak (H)	1	GFT Roll 20	1																										0
+Nihlathak (H) Desecrated G20	28	95	-2					0	Nihlathak (H) Desecrated	1	GFT Roll 20	1																										0
+Baal (H) G20			-2					0	Baal (H)	1	GFT Boss Roll 20	1																										0
+Act 5 (H) Cast A G20	8	81	-2					0	Act 5 (H) Cast A	1	GFT Roll 20	1																										0
+Act 5 (H) Champ A G20	13	81	-2					0	Act 5 (H) Champ A	1	GFT Roll 20	1																										0
+Act 5 (H) Unique A G20	15	81	-2					0	Act 5 (H) Unique A	1	GFT Roll 20	1																										0
+Act 5 (H) Champ A Desecrated G20	36	81	-2					0	Act 5 (H) Champ A Desecrated	1	GFT Roll 20	1																										0
+Act 5 (H) Unique A Desecrated G20	37	81	-2					0	Act 5 (H) Unique A Desecrated	1	GFT Roll 20	1																										0
+Act 5 (H) Cast B G20	8	83	-2					0	Act 5 (H) Cast B	1	GFT Roll 20	1																										0
+Act 5 (H) Champ B G20	13	83	-2					0	Act 5 (H) Champ B	1	GFT Roll 20	1																										0
+Act 5 (H) Unique B G20	15	83	-2					0	Act 5 (H) Unique B	1	GFT Roll 20	1																										0
+Act 5 (H) Champ B Desecrated G20	36	83	-2					0	Act 5 (H) Champ B Desecrated	1	GFT Roll 20	1																										0
+Act 5 (H) Unique B Desecrated G20	37	83	-2					0	Act 5 (H) Unique B Desecrated	1	GFT Roll 20	1																										0
+Uber Mephisto G20			-2					0	Uber Mephisto	1	GFT Uber Gifts	1																										0
+Uber Diablo G20			-2					0	Uber Diablo	1	GFT Uber Gifts	1																										0
+Uber Izual G20			-3					0	Uber Izual	1	GFT Uber Gifts	1	GFT Z Roll	1																								0
+Uber Andariel G20			-3					0	Uber Andariel	1	GFT Uber Gifts	1	GFT Z Roll	1																								0
+Uber Duriel G20			-3					0	Uber Duriel	1	GFT Uber Gifts	1	GFT Z Roll	1																								0
+Uber Baal G20			-2					0	Uber Baal	1	GFT Uber Gifts	1																										0
+Rift (H) Monster Base G5			-2					0	Rift (H) Monster Base	1	GFT Roll 5	1																										0
+Rift (H) Champion G10			-2					0	Rift (H) Champion	1	GFT Roll 10	1																										0
+Rift (H) Unique G10			-2					0	Rift (H) Unique	1	GFT Roll 10	1																										0
+Rift (H) Desecrated Champion G10			-2					0	Rift (H) Desecrated Champion	1	GFT Roll 10	1																										0
+Rift (H) Desecrated Unique G10			-2					0	Rift (H) Desecrated Unique	1	GFT Roll 10	1																										0
+Rift (H) Monster High G5			-2					0	Rift (H) Monster High	1	GFT Roll 5	1																										0
+Rift (H) Monster Low G5			-2					0	Rift (H) Monster Low	1	GFT Roll 5	1																										0
+Act 2 (H) H2H A G20	7	69	-2					0	Act 2 (H) H2H A	1	GFT Roll 20	1																										0
+Act 2 (H) Champ A G20	13	69	-2					0	Act 2 (H) Champ A	1	GFT Roll 20	1																										0
+Act 2 (H) Unique A G20	15	69	-2					0	Act 2 (H) Unique A	1	GFT Roll 20	1																										0
+Act 2 (H) Champ A Desecrated G20	36	69	-2					0	Act 2 (H) Champ A Desecrated	1	GFT Roll 20	1																										0
+Act 2 (H) Unique A Desecrated G20	37	69	-2					0	Act 2 (H) Unique A Desecrated	1	GFT Roll 20	1																										0
+Act 2 (H) Cast C G20	8	72	-2					0	Act 2 (H) Cast C	1	GFT Roll 20	1																										0
+Act 2 (H) Champ C G20	13	72	-2					0	Act 2 (H) Champ C	1	GFT Roll 20	1																										0
+Act 2 (H) Unique C G20	15	72	-2					0	Act 2 (H) Unique C	1	GFT Roll 20	1																										0
+Act 2 (H) Champ C Desecrated G20	36	72	-2					0	Act 2 (H) Champ C Desecrated	1	GFT Roll 20	1																										0
+Act 2 (H) Unique C Desecrated G20	37	72	-2					0	Act 2 (H) Unique C Desecrated	1	GFT Roll 20	1																										0
+Durielq (H) G20			-2					0	Durielq (H)	1	GFT Boss Roll 20	1																										0
+Mephistoq (H) G20			-2					0	Mephistoq (H)	1	GFT Boss Roll 20	1																										0
+Diabloq (H) G20			-2					0	Diabloq (H)	1	GFT Boss Roll 20	1																										0
+Baalq (H) G20			-2					0	Baalq (H)	1	GFT Boss Roll 20	1																										0
