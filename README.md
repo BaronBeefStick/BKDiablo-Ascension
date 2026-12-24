@@ -4,9 +4,9 @@ BKDiablo is a mod by Baron and Kex for Diablo II Resurrected. As such, it is onl
 
 This version of the game is in Beta. 
 
-WIKI is a WIP. [WIKI Link](https://bkdiablo.miraheze.org/wiki/Main_Page)
+old abandoned Wiki (Please dont really use this anymore) [WIKI Link](https://bkdiablo.miraheze.org/wiki/Main_Page)
 
-Up to date Vanilla - [BKD compare](https://ryan-reid.github.io/BT-BKDiff/)
+New Wiki with Vanilla comparison - [BKD compare](https://ryan-reid.github.io/BT-BKDiff/)
 
 [Discord Link](https://discord.gg/HZAshrGAFd)
 
